@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Mod-Id: siepert_qol
+Mod-Name: Siepert's QoL
+Mod-Version: 1.0.0
+Mod-Description: Simple fixes for the game
+Mod-Lifecycle-Listener: dev.siepert.qol.SiepertQoL
